@@ -1,4 +1,4 @@
-# trtt-tailwind-css-design-framework
+# TRTT Tailwind CSS Design Framework
 
 **TRTT Voyage repository workspace**
 
